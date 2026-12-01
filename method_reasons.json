@@ -1,0 +1,6 @@
+{
+  "2": {"method": "Combination",
+        "reason": "The automatic pick, Regression (price), relies on a price effect where higher prices go with higher sales for this product. The team reads this as a seasonal artefact, not a real price response. Combination dilutes it."},
+  "4": {"method": "Robust seasonal level",
+        "reason": "The forecast starts right after a spring peak. In the test from the same season one year earlier, the moving average carried that peak forward. This is a trade-off: compare the errors below."}
+}
